@@ -1,0 +1,68 @@
+{
+  "package_name": "微信公众号文章排版规范包",
+  "version": "1.0",
+  "common_rules_file": "markdown规范/共性原则.md",
+  "styles": [
+    {
+      "name": "极简知识科普风",
+      "file": "markdown规范/极简知识科普风.md",
+      "image": "images/01_极简知识科普风排版规范.png",
+      "use_cases": [
+        "科普",
+        "方法论",
+        "专业解读"
+      ]
+    },
+    {
+      "name": "商业媒体深度风",
+      "file": "markdown规范/商业媒体深度风.md",
+      "image": "images/02_商业媒体深度风排版规范.png",
+      "use_cases": [
+        "行业分析",
+        "人物报道",
+        "深度评论"
+      ]
+    },
+    {
+      "name": "情绪故事治愈风",
+      "file": "markdown规范/情绪故事治愈风.md",
+      "image": "images/03_情绪故事治愈风排版规范.png",
+      "use_cases": [
+        "故事",
+        "观点",
+        "情感共鸣"
+      ]
+    },
+    {
+      "name": "教程干货效率风",
+      "file": "markdown规范/教程干货效率风.md",
+      "image": "images/04_教程干货效率风排版规范.png",
+      "use_cases": [
+        "教程",
+        "运营",
+        "职场",
+        "技能分享"
+      ]
+    },
+    {
+      "name": "品牌营销活动风",
+      "file": "markdown规范/品牌营销活动风.md",
+      "image": "images/05_品牌营销活动风排版规范.png",
+      "use_cases": [
+        "活动推文",
+        "上新",
+        "宣传物料"
+      ]
+    },
+    {
+      "name": "财经专业报告风",
+      "file": "markdown规范/财经专业报告风.md",
+      "image": "images/06_财经专业报告风排版规范.png",
+      "use_cases": [
+        "商业复盘",
+        "报告摘要",
+        "趋势洞察"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号发布助手"
+  short_description: "写作、排版、配图并推送公众号草稿"
+  default_prompt: "Use $wechat-mp-publisher to write, style, illustrate, render, and push a WeChat Official Account article to the draft box."
