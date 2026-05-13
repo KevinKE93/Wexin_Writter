@@ -1,9 +1,9 @@
 ---
-name: wechat-mp-publisher
+name: Weixin_Writer
 description: Write, polish, style, illustrate, render, and push WeChat Official Account articles to the WeChat MP draft box. Use when the user asks to draft or rewrite a WeChat article, choose a WeChat layout style, apply mobile-first article formatting, prepare cover/body image plans, convert Markdown to WeChat-safe HTML, upload images/materials, create a WeChat draft, inspect draft/publish status, or publish only after explicit confirmation.
 ---
 
-# WeChat MP Publisher
+# Weixin_Writer
 
 Use this skill to produce WeChat Official Account article packages and, when credentials are available, create drafts in the WeChat MP backend.
 
