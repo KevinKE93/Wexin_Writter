@@ -1,6 +1,6 @@
 # Account Profile
 
-Use this file to preserve the user's reusable WeChat Official Account preferences. If fields are blank, ask only for the missing information that materially changes the article.
+Copy this template to `references/profile.md` and fill in only the local copy. Keep credentials out of both files. If fields are blank, ask only for missing information that materially changes the article.
 
 ## Positioning
 
@@ -74,7 +74,7 @@ Use `article_layout/style_index.json` and `article_layout/markdown规范/共性�
 - Title patterns to prefer:
 - Title patterns to avoid:
 - Digest style:
-- Maximum digest length: 120 Chinese characters
+- Digest length: ideally 45–75 Chinese characters, always under 120
 
 ## Review Rules
 

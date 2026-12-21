@@ -4,8 +4,15 @@ __pycache__/
 *.log
 *.tmp
 
+# Each contributor keeps their account settings locally.
+/references/profile.md
+
 # Local article outputs and API payloads
 article.md
 article.html
 draft_payload.json
 cover.png
+公众号排版.html
+预览.html
+数据核验清单.md
+下篇储备·*.md

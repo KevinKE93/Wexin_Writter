@@ -31,6 +31,21 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
 
 > 说明：当前 GitHub 仓库名仍是 `KevinKE93/Wexin_Writter`，Skill 名称与本地安装目录统一为 `Weixin_Writer`。
 
+## 个人配置（可选）
+
+安装后可以直接写稿。没有个人配置时，Skill 会按本次写作要求和内置排版规则选用风格。
+
+想复用公众号定位、栏目、口吻或署名，可以在正在使用的 Skill 目录下复制一份空白模板。
+
+```bash
+cd ~/.codex/skills/Weixin_Writer
+cp -n references/profile.example.md references/profile.md
+```
+
+只编辑本机的 `references/profile.md`。上面的命令会保留已有配置。Git 默认忽略这个文件，仓库只维护空白模板。不要把凭据写进任何配置文件。
+
+从旧版 Git 仓库升级时，如果你填过原来的 `references/profile.md`，请先在仓库外备份，更新后再放回原路径。若个人配置已进入本地提交，先检查待推送的提交历史。
+
 ## 使用方式
 
 在 Codex 中按名称调用：
@@ -43,12 +58,12 @@ Use $Weixin_Writer to write a WeChat Official Account article about ...
 
 - 3-8 个标题候选
 - 推荐标题
-- 120 个中文字符以内的摘要
+- 补充标题信息的摘要，建议 45–75 字，少于 120 字
 - 选定排版风格与理由
 - 文章 Markdown
 - 封面图方案
 - 正文配图方案
-- 微信渲染注意事项
+- 微信正文 HTML 和可切换 390px / 680px 宽度、支持复制正文的本地预览
 - 草稿创建前检查清单
 
 ## 文章排版系统
@@ -157,7 +172,7 @@ python3 scripts/wechat_mp.py publish \
 │   └── markdown规范/
 ├── references/
 │   ├── article-workflow.md
-│   ├── profile.md
+│   ├── profile.example.md
 │   └── wechat-api.md
 └── scripts/
     ├── layout_catalog.py
@@ -225,6 +240,10 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
 ```
 
 Restart Codex after installation.
+
+### Optional account settings
+
+The skill works without a profile. To save account preferences, run `cp -n references/profile.example.md references/profile.md` in the installed skill directory. Only edit the local, Git-ignored `references/profile.md`. Keep the shared template blank. Before upgrading an older checkout, back up any customized profile outside the repository.
 
 ### Usage
 

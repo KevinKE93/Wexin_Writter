@@ -15,7 +15,8 @@ Default to draft-box delivery. Never publish automatically.
    - target reader, purpose, desired length, column/category, freshness requirements, tone, conversion goal, and image needs.
    - If facts, dates, market claims, product details, policy details, or current events may have changed, browse and cite current sources before writing.
 2. Load account and workflow context:
-   - Load `references/profile.md` for reusable account positioning, columns, default tone, style preferences, CTA rules, and risk boundaries.
+   - If a local `references/profile.md` exists, use it for account positioning, columns, tone, style, CTA preferences, and risk boundaries. The current brief takes priority over defaults.
+   - If the file is absent, use the brief and built-in style rules. Ask only about gaps that materially affect the article. Keep `references/profile.example.md` blank.
    - Load `references/article-workflow.md` before producing or restructuring a full article.
 3. Route the article style:
    - Load `article_layout/README.md` and `article_layout/style_index.json`.
@@ -23,12 +24,13 @@ Default to draft-box delivery. Never publish automatically.
    - Select one style file from `article_layout/markdown规范/` by content type, user request, or account defaults.
    - Tell the user the selected style and one short reason before presenting the article package.
 4. Produce the article package:
-   - 3-8 title options, one recommended title, digest under 120 Chinese characters, selected layout style, article Markdown, cover image plan, body image plan, and final checklist.
-   - Keep the WeChat reader experience mobile-first: short paragraphs, explicit section rhythm, restrained highlighting, useful summaries, and a clear closing CTA.
+   - Include 3–8 title options, one recommendation, a digest that adds information to the title (ideally 45–75 Chinese characters, always under 120), the selected style, article Markdown, cover and body image plans, and a final checklist.
+   - Apply the writing and mobile checks in `references/article-workflow.md`. Lead with a concrete finding, keep figures and units consistent, and make the first two screens useful to readers.
 5. Prepare WeChat-safe HTML:
    - Use inline styles only. Do not rely on `<style>`, JavaScript, external CSS, forms, embeds, objects, or iframes.
    - Render Markdown with the bundled script:
-     `python3 scripts/wechat_mp.py render --input article.md --output article.html`
+     `python3 scripts/wechat_mp.py render --input article.md --output 公众号排版.html`
+   - For a full package, build a separate local `预览.html` with 390px and 680px views and a button to copy only the article. Keep preview controls and scripts out of the WeChat content.
 6. Handle images:
    - Prefer user-provided local images when available.
    - If new bitmap images are needed, use the image generation workflow and save local files before upload.
@@ -107,9 +109,11 @@ Use `--access-token` only when the caller already has a valid token. Otherwise t
 
 Before calling the API, verify:
 
-- The selected style file and common layout rules were used.
+- The selected style, common layout rules, and any applicable local preferences were used.
 - Title is not empty and is within WeChat title limits.
-- Digest is concise and under 120 Chinese characters.
+- The digest complements the title and stays under 120 Chinese characters.
+- Check the Chinese prose, numbers, and sources. Remove private addresses, local paths, internal names, and any sensitive details visible in images.
+- At 390px, check for horizontal overflow, awkward table labels, and broken images. For editor paste, check code line breaks and any article links.
 - Cover exists locally or an existing `thumb_media_id` was provided.
 - Body images are uploaded to WeChat or intentionally absent.
 - HTML contains no `<script>`, `<style>`, iframe/embed/object tags, external CSS, event handler attributes, or non-WeChat body image URLs.
